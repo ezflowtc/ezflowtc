@@ -1,0 +1,1 @@
+// JS for intake form validation and Stripe logic
